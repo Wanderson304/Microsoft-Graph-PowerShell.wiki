@@ -9,3 +9,6 @@ Associado ao [PowerShell](https://github.com/Wanderson304/PowerShell/wiki/1.0-Fo
 [Tutoriais do Microsoft Graph](https://learn.microsoft.com/pt-br/graph/tutorials) <br>
 [Criar scripts do PowerShell com o Microsoft Graph](https://learn.microsoft.com/pt-br/graph/tutorials/powershell?tabs=aad) <br>
 
+[Navigate the Microsoft Graph API with PowerShell](https://www.youtube.com/watch?v=czhGnlNiHDA) <br>
+[Managing Microsoft 365 through Graph API with PowerShell ](https://www.youtube.com/watch?v=sXm9kz3q5dM) <br>
+

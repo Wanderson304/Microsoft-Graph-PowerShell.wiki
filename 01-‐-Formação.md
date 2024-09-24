@@ -1,6 +1,7 @@
 **Formação**
 
-Associado ao [PowerShell](https://github.com/Wanderson304/PowerShell/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+Associado a [PowerShell](https://github.com/Wanderson304/PowerShell/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+Associado a [Microsoft Graph](https://github.com/Wanderson304/Microsoft-Graph/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
 [Doc Microsoft Graph PowerShell - Geral](https://learn.microsoft.com/en-us/powershell/microsoftgraph/?view=graph-powershell-1.0) <br>
 [Doc Microsoft Graph PowerShell - Técnica](https://learn.microsoft.com/en-us/powershell/microsoftgraph/overview?view=graph-powershell-1.0) <br>
